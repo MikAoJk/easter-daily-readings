@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Easter Daily Readings</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <header class="header">
+      <div>
+        <h1>Easter Daily Bible Reading</h1>
+        <p class="subtitle">Shows today’s reading automatically</p>
+      </div>
+
+      <div class="dateBox">
+        <div class="label">Today</div>
+        <div id="todayDate" class="date"></div>
+      </div>
+    </header>
+
+    <section class="reading">
+      <h2 id="readingTitle">Loading…</h2>
+      <p id="readingRef" class="ref"></p>
+      <div id="readingText" class="text"></div>
+
+      <div class="note" id="note"></div>
+    </section>
+
+    <footer class="footer">
+      <button id="prevBtn" type="button">Previous day</button>
+      <button id="todayBtn" type="button">Go to today</button>
+      <button id="nextBtn" type="button">Next day</button>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
